@@ -12,15 +12,16 @@ public class BearerToken {
 	@Test
 	public void bearerToken() {
 
-		//"https://httpbin.org/bearer" -H "accept: application/json" -H "Authorization: abcdefghijkl1234567890"
+		//https://gorest.co.in/public/v2/users/6942920"
 		RequestSpecification requestSpe = RestAssured.given();
-
-		requestSpe.baseUri("https://httpbin.org");
-		requestSpe.basePath("/bearer");
-		requestSpe.headers("Authorization", "abcdefghijkl1234567890");
+		
+		requestSpe.baseUri("https://gorest.co.in/");
+		requestSpe.basePath("public/v2");
+		requestSpe.pathParam("userid", "6942922");
+		requestSpe.header("Authorization", "d012afa98810b9494a2ceb37bde70179e59ea11a3bfe43b363d9eaa3b36db1dd");
 		requestSpe.header("accept", "application/json");
 
-		Response response = requestSpe.when().get();
+		Response response = requestSpe.when().get("/users/{userid}");
 		
 		
 		System.out.println("Response Status: " + response.getStatusLine());

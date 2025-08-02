@@ -30,6 +30,8 @@ public class FirstGetRequest2 {
 		String responseBody = resp.asPrettyString();
 		System.out.println(responseBody);
 		
+		
+		
 		int statusCode = resp.getStatusCode();
 		System.out.println("Status code is :"+ statusCode);
 		

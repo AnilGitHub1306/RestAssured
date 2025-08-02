@@ -25,6 +25,8 @@ public class Test002_StatusLine {
 		System.out.println("actual Status line: " + actualStatusLine);
 		Assert.assertEquals(actualStatusLine, expectedStatusline);
 				
+		;
+		
 		System.out.println("----------------------------------");
 	}
 
@@ -42,4 +44,7 @@ public class Test002_StatusLine {
 	//	validatableRes.log().all();
 		
 	}
+	
+	
+	
 }

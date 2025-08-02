@@ -1,4 +1,4 @@
-package pack4_sendingRequest;
+package pack4_sendingDataAndRequest;
 
 import org.json.simple.JSONObject;
 import org.testng.Assert;
@@ -18,13 +18,13 @@ public class PostRequest {
 	@Test
 	public void useOfPojoClassData() throws JsonProcessingException
 	{
-	// Using pojo class data is set for request
+		// Using pojo class data is set for request
 		PojoClass pojoObjectForSet =new PojoClass();
-		pojoObjectForSet.setName("Shreyash");
-		pojoObjectForSet.setJob("Prime Minister");
+		pojoObjectForSet.setName("Shreyash Adhav");
+		pojoObjectForSet.setJob("Prime Minister Of BHARAT");
 		
-	// Convert pojo class object to the JSON data by using object Mapper class methods
-	// Serialization(Class object to Json Data )
+		// Convert pojo class object to the JSON data by using object Mapper class methods 
+		// Serialization(Class object to Json Data )
 		
 		ObjectMapper objMap = new ObjectMapper();
 		String jsonData = objMap.writerWithDefaultPrettyPrinter().writeValueAsString(pojoObjectForSet);

@@ -3,13 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="pack6_ApiChaining.ApiChaining">
+      <class name="test.Test001_GetSingleUser">
         <methods>
-          <include name="updateUser"/>
-          <include name="deleteUser"/>
-          <include name="getUser"/>
+          <include name="test001_GetSingleUser"/>
         </methods>
-      </class> <!-- pack6_ApiChaining.ApiChaining -->
+      </class> <!-- test.Test001_GetSingleUser -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

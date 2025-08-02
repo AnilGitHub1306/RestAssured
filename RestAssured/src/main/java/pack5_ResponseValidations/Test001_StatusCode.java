@@ -20,8 +20,10 @@ public class Test001_StatusCode {
 		Response response = requestSen.get();
 
 		int actualStatusCode = response.getStatusCode();
+		int expecteStatusCode =200;
 		System.out.println("actual Status Code: " + actualStatusCode);
-		Assert.assertEquals(actualStatusCode, 200);
+		
+		Assert.assertEquals(actualStatusCode, expecteStatusCode);
 		
 		System.out.println("----------------------------------");
 	}

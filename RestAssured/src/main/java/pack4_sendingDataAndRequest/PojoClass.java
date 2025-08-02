@@ -1,4 +1,4 @@
-package pack4_sendingRequest;
+package pack4_sendingDataAndRequest;
 
 public class PojoClass {
 	private String name;

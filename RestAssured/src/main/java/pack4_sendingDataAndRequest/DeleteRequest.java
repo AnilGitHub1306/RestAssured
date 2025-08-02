@@ -1,4 +1,4 @@
-package pack4_sendingRequest;
+package pack4_sendingDataAndRequest;
 
 import org.testng.Assert;
 import org.testng.annotations.Test;

@@ -22,8 +22,8 @@ public class Test012_ResponseBodyValidation {
 		RequestSender requestSen = requestSpe.when();
 		Response response = requestSen.get();
 
-		JsonPath jsonRresponseBody = response.getBody().jsonPath();
-		Assert.assertEquals(jsonRresponseBody.get("data.first_name"), "Janet");
+		JsonPath jsonResponseBody = response.getBody().jsonPath();
+		Assert.assertEquals(jsonResponseBody.get("data.first_name"), "Janet");
 	
 		System.out.println("----------------------------------");
 	}

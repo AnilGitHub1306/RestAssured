@@ -23,7 +23,7 @@ public class Test015_JsonSchemaValidationByJsonFile {
 		
 		 System.out.println(resp.asPrettyString());
 		 String jsonStringbody = resp.getBody().asString();
-		
+		 
 		 boolean isValide=JsonSchemaValidator.matchesJsonSchema(f).matches(jsonStringbody);
 		 Assert.assertTrue(isValide);
 	}

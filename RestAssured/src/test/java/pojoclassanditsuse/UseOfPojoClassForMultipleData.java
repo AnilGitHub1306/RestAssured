@@ -43,15 +43,15 @@ public class UseOfPojoClassForMultipleData {
 		datalist.add(pojoObjectForSet3);
 	
 		// Serialization(Class object to Json Data )
-		ObjectMapper objMap = new ObjectMapper();
-		String jsonData = objMap.writerWithDefaultPrettyPrinter().writeValueAsString(datalist);
+	//	ObjectMapper objMap = new ObjectMapper();
+	//	String jsonData = objMap.writerWithDefaultPrettyPrinter().writeValueAsString(datalist);
 	//	System.out.println(jsonData);
 		
 		// Providing the specifications
 		RequestSpecification requestSpe = RestAssured.given();
 		requestSpe.contentType("application/json; charset=utf-8");
 		requestSpe.header("Content-Type", "application/json");
-		requestSpe.body(jsonData); 
+		requestSpe.body(datalist); 
 
 		Response resp = requestSpe.when().post("https://reqres.in/api/users");
 

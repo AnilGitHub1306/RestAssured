@@ -80,11 +80,11 @@ public class Test014_JsonSchemaValidationByVariable {
 		 RequestSender requestSen= requestSpe.when();
 		 Response resp = requestSen.get("https://reqres.in/api/users?page=2");
 		
-		System.out.println(resp.asPrettyString());
-		String jsonbody = resp.getBody().asString();
+		String jsonStringbody = resp.getBody().asString();
 		
-		boolean isValide=JsonSchemaValidator.matchesJsonSchema(jsonSchema).matches(jsonbody);
+		boolean isValide=JsonSchemaValidator.matchesJsonSchema(jsonSchema).matches(jsonStringbody);
 		Assert.assertTrue(isValide);
+		System.out.println(isValide);
 		
 	}
 }

@@ -3,41 +3,37 @@ package pack6_ApiChaining;
 public class Pojo {
 	
 	
-	int id;
-	String city;
-	String first_name;
-	String last_name;
-	String avatar;
-	public int getId() {
-		return id;
+
+	String name;
+	String email;
+	String gender;
+	String status;
+	public String getName() {
+		return name;
 	}
-	public void setId(int id) {
-		this.id = id;
+	public void setName(String name) {
+		this.name = name;
 	}
-	public String getCity() {
-		return city;
+	public String getEmail() {
+		return email;
 	}
-	public void setCity(String city) {
-		this.city = city;
+	public void setEmail(String email) {
+		this.email = email;
 	}
-	public String getFirst_name() {
-		return first_name;
+	public String getGender() {
+		return gender;
 	}
-	public void setFirst_name(String first_name) {
-		this.first_name = first_name;
+	public void setGender(String gender) {
+		this.gender = gender;
 	}
-	public String getLast_name() {
-		return last_name;
+	public String getStatus() {
+		return status;
 	}
-	public void setLast_name(String last_name) {
-		this.last_name = last_name;
+	public void setStatus(String status) {
+		this.status = status;
 	}
-	public String getAvatar() {
-		return avatar;
-	}
-	public void setAvatar(String avatar) {
-		this.avatar = avatar;
-	}
+	
+
 
 		
 

@@ -29,18 +29,8 @@ public class Test001_GetSingleUser {
 		RequestSpecification requestSpe = RestAssured.given();
 		RequestSender requestSen = requestSpe.when();
 		Response response = requestSen.get();
-		String jsonData = response.getBody().asString();
-		System.out.println(jsonData);
-
+		String jsonData = response.getBody().asPrettyString();
 		
-		// Converting the Json Data to the class object
-		ObjectMapper objMap = new ObjectMapper();
-		objMap.configure(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES, false);
-		Test001_PojoclassForSingleuser pojoObjectForGet= objMap.readValue(jsonData, Test001_PojoclassForSingleuser.class);
-			
-		System.out.println(pojoObjectForGet.getId());
-
-		
-		
+		System.out.println(response.jsonPath().getInt("data.id"));
 	}
 }

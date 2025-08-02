@@ -19,11 +19,14 @@ public class AddUrlInRequest {
 	public void passURLInRequest_2Way()
 	{ 	//https://api.example.com:8080/v1/users/123/orders?sort=desc&limit=5
 		
-		RestAssured.baseURI = "https://api.example.com";
-		RestAssured.port = 8080; 
-		RestAssured.basePath = "/v1";
+//		RestAssured.baseURI = "https://api.example.com";
+//		RestAssured.port = 8080; 
+//		RestAssured.basePath = "/v1";
 
 		RequestSpecification requestSpe = RestAssured.given();
+			requestSpe.baseUri("https://api.example.com");
+			requestSpe.port(8080);
+			requestSpe.basePath("/v1");
 			requestSpe.pathParam("userId", 123);
 			requestSpe.queryParam("sort", "desc");
 			requestSpe.queryParam("limit", 5);
